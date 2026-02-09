@@ -1,0 +1,166 @@
+.container{
+    height: 100vh;
+    width: 100vh;
+    padding: 0px;
+    background-color: rgb(250, 167, 222);
+}
+
+/* NAV BAR */
+.nav-box{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100vh;
+    height: fit-content;
+    padding: 12px;
+}
+
+.nav-avail{
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+    background: rgb(151, 203, 219);
+    border-radius: 15px;
+}
+.nav-user{
+    margin: 4px;
+}
+.nav-avail{
+    margin: 4px;
+}
+
+.nav-title{
+    background: rgb(151, 203, 219);
+    border-radius: 15px;
+    margin: 4px;
+}
+
+.nav-connect{
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+    background: rgb(151, 203, 219);
+    border-radius: 15px;
+}
+
+/* USER NAME AND ABOUT */
+.main-username{
+    font-size: 46px;
+    font-weight: 500;
+}
+
+.main-about{
+    font-size: 26px;
+    font-weight: 200;
+}
+
+/* CONTACT PAGE */
+.index-bar{
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+    padding: 24px;
+    gap: 21px;
+}
+
+.index{
+    font-size: 32px;
+    color: white;
+}
+
+.links{
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+    padding: 12px;
+    gap: 12px;
+}
+
+.link{
+    font-size: 18px;
+    color: white;
+     text-decoration: underline;
+}
+
+.platform-links{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: fit-content;
+    height: fit-content;
+    padding: 12px;
+}
+
+.p-link{
+    font-size: 8px;
+    color: white;
+    font-weight: 100;
+}
+
+/* WORK PAGE */
+.work-header{
+    font-size: 28px;
+    font-weight: 200;
+}
+
+.work-page-title{
+    font-size: 98px;
+    font-weight: 300;
+}
+
+.slider-view{
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+}
+
+.slider-view-text{
+     font-size: 20px;
+    font-weight: 200;
+}
+
+.proj-view{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.proj{
+    height: 250px;
+    width: 150px;
+}
+
+.proj-title{
+    font-size: 40px;
+    font-weight: 400;
+}
+
+/* TECH PAGE */
+.tech-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width: fit-content;
+    height: fit-content;
+    padding: 24px;
+    gap: 18px;
+}
+
+.tech-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 16px;
+}
+
+.tech-header{
+    font-size: medium;
+    font-weight: 300;
+    color: rgb(224, 144, 120);
+}
+
+.tech{
+    font-size: medium;
+    font-weight: 300;
+    color: rgb(87, 35, 19);  
+}
